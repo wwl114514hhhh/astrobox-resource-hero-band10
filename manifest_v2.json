@@ -1,0 +1,30 @@
+{
+  "item": {
+    "id": "com.trae.heroband.band10",
+    "restype": "quick_app",
+    "name": "英雄手环",
+    "description": "英雄手环是一款英雄变身主题的互动模拟应用，包含11款英雄剪影。点按上方或下方切换英雄，顶部长按随机选择；点按表盘触发红白闪烁与震动，约3秒后自动复位。",
+    "preview": [
+      "media/6a6042070905f70792973169_01_ben10_intro_3x4.png",
+      "media/6a6042070905f70792973169_02_ben10_features_3x4.png",
+      "media/6a6042070905f70792973169_05_hero_band_copyright_3x4.png"
+    ],
+    "icon": "media/6a6042070905f70792973169_04_hero_band_icon_1x1.webp",
+    "cover": "media/6a6042070905f70792973169_03_ben10_cover_3x2.png",
+    "author": [
+      {
+        "name": "QAZWSXEDCRFVTGB0",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.1",
+      "file_name": "downloads/6a6042070905f70792973169_英雄手环_小米手环10_1.0.1.rpk",
+      "versionCode": 2
+    }
+  },
+  "ext": {}
+}
